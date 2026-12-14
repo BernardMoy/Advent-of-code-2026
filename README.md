@@ -1,6 +1,11 @@
 # Advent of Code 2026
 
-[Link](https://adventofcode.com/2026)
+An attempt on [Advent of Code 2026](https://adventofcode.com/2026).
+
+My attempts of previous years of Advent of Code can be found here: 
+- [GitHub - Advent of Code 2025](https://github.com/BernardMoy/Advent-of-Code-2025)
+- [GitHub - Advent of Code 2024](https://github.com/BernardMoy/Advent-of-Code-2024)
+- [GitHub - Advent of Code 2023](https://github.com/BernardMoy/Advent-of-Code-2023)
 
 ## Language
 
